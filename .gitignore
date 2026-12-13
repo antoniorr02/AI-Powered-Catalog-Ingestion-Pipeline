@@ -1,0 +1,8 @@
+.env
+.venv/
+__pycache__/
+input/*
+!input/.gitkeep
+output/
+catalogo.csv
+catalogo.csv.bak

@@ -1,0 +1,10 @@
+azure-ai-projects>=2.0,<3
+azure-identity>=1.19
+openai>=2.0
+pydantic>=2.8,<3
+python-dotenv>=1.0
+rembg[cpu]>=2.0.60,<3
+opencv-python-headless>=4.9
+numpy>=1.26
+pillow>=10.4
+playwright>=1.47
